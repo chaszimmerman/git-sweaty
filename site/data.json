@@ -11212,6 +11212,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21145688034",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 12,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21169417618",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -21544,6 +21553,15 @@
           "distance": 8410.2,
           "elevation_gain": 160.0,
           "moving_time": 2791.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21169417618"
+          ],
+          "count": 1,
+          "distance": 10174.9,
+          "elevation_gain": 194.0,
+          "moving_time": 3600.0
         }
       },
       "Walk": {
@@ -21595,7 +21613,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:10:51.518141+00:00",
+  "generated_at": "2026-11-29T21:10:53.086099+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/97932238",
   "repo": "chaszimmerman/git-sweaty",
