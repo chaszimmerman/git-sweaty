@@ -15698,5 +15698,18 @@
     "start_date_local": "2026-11-30T17:26:21Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 4387.1,
+    "elevation_gain": 0.0,
+    "id": "21207812795",
+    "moving_time": 1375.0,
+    "name": "Afternoon Treadmill Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T17:18:07Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

@@ -11230,6 +11230,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21182451862",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 17,
+      "name": "Afternoon Treadmill Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21207812795",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -21580,6 +21589,15 @@
           "distance": 6684.1,
           "elevation_gain": 0.0,
           "moving_time": 2136.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21207812795"
+          ],
+          "count": 1,
+          "distance": 4387.1,
+          "elevation_gain": 0.0,
+          "moving_time": 1375.0
         }
       },
       "Walk": {
@@ -21631,7 +21649,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T13:06:33.744119+00:00",
+  "generated_at": "2026-12-03T17:13:03.469725+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/97932238",
   "repo": "chaszimmerman/git-sweaty",
