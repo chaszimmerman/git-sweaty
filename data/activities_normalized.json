@@ -15711,5 +15711,31 @@
     "start_date_local": "2026-12-02T17:18:07Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 3923.0,
+    "elevation_gain": 0.0,
+    "id": "21219981056",
+    "moving_time": 1194.0,
+    "name": "Afternoon Treadmill Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T17:37:34Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 5626.8,
+    "elevation_gain": 113.0,
+    "id": "21228201731",
+    "moving_time": 1786.0,
+    "name": "Lunch hills then bagel sandwiches",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T11:44:42Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

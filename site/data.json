@@ -11239,6 +11239,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21207812795",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 17,
+      "name": "Afternoon Treadmill Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21219981056",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 11,
+      "name": "Lunch hills then bagel sandwiches",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21228201731",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -21598,6 +21616,24 @@
           "distance": 4387.1,
           "elevation_gain": 0.0,
           "moving_time": 1375.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21219981056"
+          ],
+          "count": 1,
+          "distance": 3923.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1194.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21228201731"
+          ],
+          "count": 1,
+          "distance": 5626.8,
+          "elevation_gain": 113.0,
+          "moving_time": 1786.0
         }
       },
       "Walk": {
@@ -21649,7 +21685,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T17:13:03.469725+00:00",
+  "generated_at": "2026-12-04T21:18:16.039809+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/97932238",
   "repo": "chaszimmerman/git-sweaty",
