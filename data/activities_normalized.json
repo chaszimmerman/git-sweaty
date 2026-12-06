@@ -15737,5 +15737,27 @@
     "start_date_local": "2026-12-04T11:44:42Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "avg_feels_f": 41,
+    "avg_hr": 168,
+    "avg_temp_f": 48,
+    "date": "2026-12-06",
+    "distance": 4978.5,
+    "elevation_gain": 70.0,
+    "id": "21250463895",
+    "is_race": true,
+    "mile_paces": [
+      452,
+      464,
+      470
+    ],
+    "moving_time": 1428.0,
+    "name": "Angel Park 5K",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T08:30:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

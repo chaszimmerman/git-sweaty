@@ -11257,6 +11257,27 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21228201731",
       "year": 2026
+    },
+    {
+      "avg_feels_f": 41,
+      "avg_hr": 168,
+      "avg_temp_f": 48,
+      "date": "2026-12-06",
+      "distance": 4978.5,
+      "elevation_gain": 70.0,
+      "hour": 8,
+      "is_race": true,
+      "mile_paces": [
+        452,
+        464,
+        470
+      ],
+      "moving_time": 1428.0,
+      "name": "Angel Park 5K",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21250463895",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -21634,6 +21655,15 @@
           "distance": 5626.8,
           "elevation_gain": 113.0,
           "moving_time": 1786.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21250463895"
+          ],
+          "count": 1,
+          "distance": 4978.5,
+          "elevation_gain": 70.0,
+          "moving_time": 1428.0
         }
       },
       "Walk": {
@@ -21685,7 +21715,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:20:13.231750+00:00",
+  "generated_at": "2026-12-06T15:43:51.555660+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/97932238",
   "repo": "chaszimmerman/git-sweaty",

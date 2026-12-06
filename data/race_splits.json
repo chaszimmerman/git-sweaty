@@ -1398,6 +1398,28 @@
       "moving_s": 167
     }
   ],
+  "21250463895": [
+    {
+      "dist_m": 1610.6,
+      "elapsed_s": 452,
+      "moving_s": 452
+    },
+    {
+      "dist_m": 1609.5,
+      "elapsed_s": 464,
+      "moving_s": 464
+    },
+    {
+      "dist_m": 1611.1,
+      "elapsed_s": 471,
+      "moving_s": 471
+    },
+    {
+      "dist_m": 147.3,
+      "elapsed_s": 41,
+      "moving_s": 41
+    }
+  ],
   "6672089271": [
     {
       "dist_m": 1610.3,
