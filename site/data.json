@@ -11287,6 +11287,29 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21308705909",
       "year": 2026
+    },
+    {
+      "avg_feels_f": 27,
+      "avg_hr": 136,
+      "avg_temp_f": 34,
+      "date": "2026-12-12",
+      "distance": 8118.5,
+      "elevation_gain": 75.0,
+      "hour": 8,
+      "is_race": true,
+      "mile_paces": [
+        706,
+        698,
+        515,
+        640,
+        739
+      ],
+      "moving_time": 3328.0,
+      "name": "Celtic Solstice 5 Miler",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21320627154",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -21682,6 +21705,15 @@
           "distance": 5719.0,
           "elevation_gain": 40.0,
           "moving_time": 2280.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21320627154"
+          ],
+          "count": 1,
+          "distance": 8118.5,
+          "elevation_gain": 75.0,
+          "moving_time": 3328.0
         }
       },
       "Walk": {
@@ -21733,7 +21765,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:36:55.113128+00:00",
+  "generated_at": "2026-12-13T01:45:53.113227+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/97932238",
   "repo": "chaszimmerman/git-sweaty",

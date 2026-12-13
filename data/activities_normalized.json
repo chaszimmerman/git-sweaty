@@ -15772,5 +15772,29 @@
     "start_date_local": "2026-12-11T08:22:31Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "avg_feels_f": 27,
+    "avg_hr": 136,
+    "avg_temp_f": 34,
+    "date": "2026-12-12",
+    "distance": 8118.5,
+    "elevation_gain": 75.0,
+    "id": "21320627154",
+    "is_race": true,
+    "mile_paces": [
+      706,
+      698,
+      515,
+      640,
+      739
+    ],
+    "moving_time": 3328.0,
+    "name": "Celtic Solstice 5 Miler",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T08:42:03Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

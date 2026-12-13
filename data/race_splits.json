@@ -1420,6 +1420,38 @@
       "moving_s": 41
     }
   ],
+  "21320627154": [
+    {
+      "dist_m": 1610.0,
+      "elapsed_s": 706,
+      "moving_s": 706
+    },
+    {
+      "dist_m": 1608.8,
+      "elapsed_s": 1000,
+      "moving_s": 698
+    },
+    {
+      "dist_m": 1612.4,
+      "elapsed_s": 516,
+      "moving_s": 516
+    },
+    {
+      "dist_m": 1607.0,
+      "elapsed_s": 639,
+      "moving_s": 639
+    },
+    {
+      "dist_m": 1608.6,
+      "elapsed_s": 739,
+      "moving_s": 739
+    },
+    {
+      "dist_m": 71.7,
+      "elapsed_s": 30,
+      "moving_s": 30
+    }
+  ],
   "6672089271": [
     {
       "dist_m": 1610.3,
